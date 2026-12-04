@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "latest": "0.1.0",
-  "manifest": "manifest/manifest.json",
+  "manifest": "manifest.json",
   "manifest_sha256": "b5dd30879f75a7dc4391ba365ce74b7565dc167803a32f014a05508eea8d3f71",
   "release_tag": "v0.1.0"
 }
