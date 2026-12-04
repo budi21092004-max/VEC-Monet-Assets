@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "base_url": "https://github.com/budi21092004-max/VEC-Monet-Assets/releases/download/v0.1.0/",
+  "note": "engine_slot = adapter ke slot GTA 14-19, BUKAN allocator baru. Jangan kirim vec_id ke native/injector.",
+  "skins": [
+    {
+      "vec_id": 20001,
+      "name": "bmori",
+      "engine_slot": 14,
+      "dff": {
+        "file": "bmori.dff",
+        "bytes": 976025,
+        "sha256": "ae2382cac225abed64fc8c224723b9ddb54779d2fd1ebb4711e805a089869d4b"
+      },
+      "txd": {
+        "file": "bmori.txd",
+        "bytes": 1132528,
+        "sha256": "ffd25438f7fdc0347694736783b5a9506fe4c2eacf1096862d1a9002af2195a6"
+      }
+    },
+    {
+      "vec_id": 20002,
+      "name": "bmost",
+      "engine_slot": 15,
+      "dff": {
+        "file": "bmost.dff",
+        "bytes": 483866,
+        "sha256": "8c5c8cf9bf9de13f7ea10ea1f16eb9b04eafa532a7490d46ff8b358d32a04e4b"
+      },
+      "txd": {
+        "file": "bmost.txd",
+        "bytes": 323144,
+        "sha256": "a5260161d794150a457a360af9f0290bf0a9644d4dd0fd79bd7f1b8bd433cd39"
+      }
+    },
+    {
+      "vec_id": 20003,
+      "name": "bmyap",
+      "engine_slot": 16,
+      "dff": {
+        "file": "bmyap.dff",
+        "bytes": 1496692,
+        "sha256": "fa773bb72a503a493ba2c62c02fea59bbaa3a0dc471966d2a0155ad8885568cb"
+      },
+      "txd": {
+        "file": "bmyap.txd",
+        "bytes": 1132528,
+        "sha256": "a24e4391b1d8ab3f5eaca0983fa7a545e0812ecd9f08b6049e5ebaae032a6085"
+      }
+    },
+    {
+      "vec_id": 20004,
+      "name": "bmybu",
+      "engine_slot": 17,
+      "dff": {
+        "file": "bmybu.dff",
+        "bytes": 2020373,
+        "sha256": "8b9637a94745a27f68b518d4efc261cce9f95be4fa997f3f285a5e4dcb405ef3"
+      },
+      "txd": {
+        "file": "bmybu.txd",
+        "bytes": 1006148,
+        "sha256": "f1a36529c3a20dcb89c965834e47b1b3b290c09ec45c2092241cf66441673b18"
+      }
+    },
+    {
+      "vec_id": 20005,
+      "name": "bmybe",
+      "engine_slot": 18,
+      "dff": {
+        "file": "bmybe.dff",
+        "bytes": 111753,
+        "sha256": "7b95a612b289c7952103660027e61860d2095df824751e3589c4b205580b6e25"
+      },
+      "txd": {
+        "file": "bmybe.txd",
+        "bytes": 410024,
+        "sha256": "12c0664e40a074fb2a7010584f89980ae463008bc928c0ba3e3618b5a1065fb9"
+      }
+    },
+    {
+      "vec_id": 20006,
+      "name": "bmydj",
+      "engine_slot": 19,
+      "dff": {
+        "file": "bmydj.dff",
+        "bytes": 1835802,
+        "sha256": "16f898c8cfe3e8f1bf34243b8b5c99b5be21952be2db78d1d1eb99b05eecebb2"
+      },
+      "txd": {
+        "file": "bmydj.txd",
+        "bytes": 7428744,
+        "sha256": "470087093cfca4999770c7303f3ecce59af21f244d3bf2deffa1ccf49fc5686c"
+      }
+    }
+  ]
+}
