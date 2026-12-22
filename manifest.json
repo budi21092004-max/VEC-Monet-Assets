@@ -93,6 +93,76 @@
         "bytes": 7428744,
         "sha256": "470087093cfca4999770c7303f3ecce59af21f244d3bf2deffa1ccf49fc5686c"
       }
+    },
+    {
+      "vec_id": 20007,
+      "name": "maccer",
+      "dff": {
+        "file": "maccer.dff",
+        "bytes": 644081,
+        "sha256": "b2ba1b35858d1b081f369dbd29f7a09a4587e1a16fc42d1c934c5e931709b950"
+      },
+      "txd": {
+        "file": "maccer.txd",
+        "bytes": 1505104,
+        "sha256": "acf700117f3e0ac4a31f75611e7d165adcfbdad6624889b4359ff3150b2ac898"
+      }
+    },
+    {
+      "vec_id": 20008,
+      "name": "nlemelayatlock",
+      "dff": {
+        "file": "nlemelayatlock.dff",
+        "bytes": 1269505,
+        "sha256": "6f8bcee71a2d7624b508602e004f480dc0e79c5ce06b87545aa71508e9488f21"
+      },
+      "txd": {
+        "file": "nlemelayatlock.txd",
+        "bytes": 1356400,
+        "sha256": "d6999ab30b805180fd8cc5d88f57942a7487c4d3788d60e44b36546ab6a5fcaa"
+      }
+    },
+    {
+      "vec_id": 20009,
+      "name": "rename",
+      "dff": {
+        "file": "rename.dff",
+        "bytes": 1136914,
+        "sha256": "531c35dbddad56569b91a494045b9db223e93482d62d754cf4ce83b70ceaf39d"
+      },
+      "txd": {
+        "file": "rename.txd",
+        "bytes": 1039800,
+        "sha256": "a14b12d11cc1040e629112306581cd9530a9c56ad41cce030ba5cdca83543d9c"
+      }
+    },
+    {
+      "vec_id": 20010,
+      "name": "sandxx",
+      "dff": {
+        "file": "sandxx.dff",
+        "bytes": 625054,
+        "sha256": "dd90d12fe37683c861eea9068d2888138b5e2df85ce9eb6f46783948f690b306"
+      },
+      "txd": {
+        "file": "sandxx.txd",
+        "bytes": 656668,
+        "sha256": "2ec7c0f961e3ee93adb242f4154f11775fc96929258ac6481a9f9bb5ba7ecd45"
+      }
+    },
+    {
+      "vec_id": 20011,
+      "name": "vintagemods",
+      "dff": {
+        "file": "vintagemods.dff",
+        "bytes": 1590655,
+        "sha256": "c52891b5f267168a0b0261aa0f502888e1b62a0512c42cc0cf4393f1f8c54045"
+      },
+      "txd": {
+        "file": "vintagemods.txd",
+        "bytes": 1399584,
+        "sha256": "320f9fb2a3ce7a731a2f5db01e4e4a572b2ff8de2d2973ff790664862e68a5a6"
+      }
     }
   ]
 }
