@@ -1,2 +1,2 @@
-http://149.41.195.53:7009/api/skins
+http://iriguchi.proxy.rlwy.net:44994/api/skins
 - Sinkron toys sudah aktif
